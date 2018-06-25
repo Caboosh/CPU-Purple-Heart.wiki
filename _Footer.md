@@ -1,0 +1,1 @@
+CPU Purple Heart (Neptune) is a character from Idea Factory's awesome game series Hyperdimension Neptunia, go check the games out!
