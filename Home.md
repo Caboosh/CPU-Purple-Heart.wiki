@@ -1,1 +1,1 @@
-# WIKI HAS MOVED TO [HERE](cpuneptune.cameronmiller.me)
+# WIKI HAS MOVED TO [HERE](http://cpuneptune.cameronmiller.me)
